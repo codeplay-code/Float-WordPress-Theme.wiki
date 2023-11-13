@@ -13,13 +13,12 @@ Float is a responsive blog theme for WordPress. With the Customizer it is really
 * Custom archive page template
 * Multiple font options
 * Translation ready
+The current version is 2.4.0 (November 13th, 2023)
+2.4.0 (November 13th, 2023)
 
-The current version is 2.3.0. Released on August 8th, 2022.
-
-2.3.0 (August 8th, 2022)
-
-`- Float Plugin was updated to 1.3.0. Please update the plugin.`
-`- Fixed a small bug which caused an error on certain PHP versions.`
-`- Accessibility improvements.`
-
+- Float Plugin was updated to 1.4.0. Please update the plugin.
+- Envato Market Plugin was updated to 2.0.10. Please update the plugin.
+- Archive pages now show the term description also on the alternate layout option.
+- Replaced Twitter icon with X icon.
+- Minor code fixes.
 
